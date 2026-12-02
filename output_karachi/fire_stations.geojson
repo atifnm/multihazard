@@ -1,0 +1,22 @@
+{
+"type": "FeatureCollection",
+"name": "fire_stations",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "name": "Gulshan-e-Iqbal Fire Station" }, "geometry": { "type": "Point", "coordinates": [ 67.0911351, 24.9137344 ] } },
+{ "type": "Feature", "properties": { "name": "Shah Faisal Town Fire station" }, "geometry": { "type": "Point", "coordinates": [ 67.1426702, 24.8848041 ] } },
+{ "type": "Feature", "properties": { "name": "Orangi Fire Station CDGK" }, "geometry": { "type": "Point", "coordinates": [ 67.0074169, 24.9369468 ] } },
+{ "type": "Feature", "properties": { "name": "Landhi Fire Station" }, "geometry": { "type": "Point", "coordinates": [ 67.1989184, 24.8421647 ] } },
+{ "type": "Feature", "properties": { "name": "Manzoor Colony Fire Station" }, "geometry": { "type": "Point", "coordinates": [ 67.0891886, 24.8589765 ] } },
+{ "type": "Feature", "properties": { "name": "Haseen Habib Trading (Pvt) Ltd" }, "geometry": { "type": "Point", "coordinates": [ 67.0714454, 24.8304433 ] } },
+{ "type": "Feature", "properties": { "name": "Sohrab Goth Fire Station" }, "geometry": { "type": "Point", "coordinates": [ 67.0831027, 24.9445943 ] } },
+{ "type": "Feature", "properties": { "name": "NAZIMABAD FIRE STATION" }, "geometry": { "type": "Point", "coordinates": [ 67.0323857, 24.9208232 ] } },
+{ "type": "Feature", "properties": { "name": "Madina CNG 2" }, "geometry": { "type": "Point", "coordinates": [ 67.0550506, 24.8838895 ] } },
+{ "type": "Feature", "properties": { "name": "Gulshan-e-Iqbal Fire Station" }, "geometry": { "type": "Point", "coordinates": [ 67.0915733, 24.9141518 ] } },
+{ "type": "Feature", "properties": { "name": "Saddar Fire Station" }, "geometry": { "type": "Point", "coordinates": [ 67.029657954663818, 24.8636861 ] } },
+{ "type": "Feature", "properties": { "name": "Karsaz Fire Station" }, "geometry": { "type": "Point", "coordinates": [ 67.09612941176286, 24.885757 ] } },
+{ "type": "Feature", "properties": { "name": "CAA Fire Station" }, "geometry": { "type": "Point", "coordinates": [ 67.163244895645533, 24.901756 ] } },
+{ "type": "Feature", "properties": { "name": "AKU Fire Station" }, "geometry": { "type": "Point", "coordinates": [ 67.07685969830311, 24.89354135 ] } },
+{ "type": "Feature", "properties": { "name": "Fire station (OSM 1484103674)" }, "geometry": { "type": "Point", "coordinates": [ 67.089205061740813, 24.85890655 ] } }
+]
+}
