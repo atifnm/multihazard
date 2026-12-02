@@ -1,0 +1,14 @@
+geopandas
+shapely>=2.0
+scipy
+scikit-learn
+joblib
+pyarrow
+pyogrio
+openpyxl
+streamlit
+plotly
+pydeck
+requests
+pandas
+numpy

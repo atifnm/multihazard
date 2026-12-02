@@ -1,0 +1,11 @@
+.venv/
+.vscode/
+__pycache__/
+*.py[cod]
+cache_karachi/
+output_karachi/
+dem/*.tif
+google_open_buildings_karachi.*
+karachi_buildings_full.*
+cloudflared
+cloudflared.log
